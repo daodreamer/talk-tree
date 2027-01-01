@@ -1,0 +1,17 @@
+{
+  "name": "talk-tree",
+  "description": "A decision tree beside the chat that Haiku keeps in step with the conversation",
+  "author": {
+    "name": "DaoDreamer",
+    "url": "https://github.com/daodreamer"
+  },
+  "homepage": "https://github.com/daodreamer/talk-tree",
+  "repository": "https://github.com/daodreamer/talk-tree",
+  "license": "MIT",
+  "keywords": [
+    "mod",
+    "decision-tree",
+    "conversation"
+  ],
+  "types": "./types/index.d.ts"
+}

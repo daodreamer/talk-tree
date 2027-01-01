@@ -1,0 +1,17 @@
+# Environment (personal tokens) - never commit
+.env
+
+# Claude Code local settings (may contain tokens)
+.claude/settings.local.json
+
+# Type declarations that Claude Code writes beside a loaded mod
+.claude-plugin/types/
+tsconfig.json
+
+.idea
+.vscode
+
+# Temporary files
+.tmp/
+
+node_modules/
